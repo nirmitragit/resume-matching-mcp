@@ -1,0 +1,5 @@
+Manish Silva | manish.silva@example.com | +1 555 6072
+Summary: Java developer working on banking and enterprise systems.
+Experience: Java Developer, Blue Yonder Health (2023-2025). Worked on Kafka, Git, Java.
+Experience: Analyst, Coho Vineyard (2021-2023). Early work with Spring Boot, Oracle.
+Skills: Kafka, Git, Java, Jenkins, Spring Boot, Oracle

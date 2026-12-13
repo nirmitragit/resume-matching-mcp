@@ -1,0 +1,6 @@
+Mia Haddad | mia.haddad@example.com | +1 555 7912
+Summary: Java developer working on banking and enterprise systems. 5 years of experience.
+Experience: Java Developer, Fabrikam Bank (2022-2025). Worked on SQL, Oracle, Docker.
+Experience: Intern, Contoso Retail (2020-2022). Early work with Git, Spring Boot.
+Education: B.Tech Computer Science (2016-2020).
+Skills: SQL, Oracle, Docker, Java, Jenkins, Git, Spring Boot

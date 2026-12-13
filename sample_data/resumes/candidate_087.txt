@@ -1,0 +1,5 @@
+Rohan Haddad | rohan.haddad@example.com | +1 555 2251
+Summary: Data scientist focused on forecasting and experimentation.
+Experience: Data Scientist, Proseware Labs (2021-2024). Worked on Python, SQL, AWS.
+Experience: Intern, Lucerne Studio (2018-2021). Early work with Spark, scikit-learn.
+Skills: Python, SQL, AWS, pandas, Spark, scikit-learn

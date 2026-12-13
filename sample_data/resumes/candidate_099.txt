@@ -1,0 +1,4 @@
+Asha Kapoor | asha.kapoor@example.com | +1 555 6493
+Summary: Full-stack developer shipping web products end to end.
+Experience: Full-stack Developer, Humongous Insurance (2025-2025). Worked on React, REST, AWS.
+Skills: React, REST, AWS, TypeScript, Node.js, MongoDB, Git

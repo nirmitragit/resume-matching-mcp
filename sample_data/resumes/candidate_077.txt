@@ -1,0 +1,5 @@
+Sanjay Gupta | sanjay.gupta@example.com | +1 555 2874
+Summary: Backend engineer building APIs and data services.
+Experience: Backend Engineer, Northwind Logistics (2022-2025). Worked on Django, FastAPI, PostgreSQL.
+Experience: Junior Developer, Fabrikam Bank (2020-2022). Early work with MySQL, Flask.
+Skills: Django, FastAPI, PostgreSQL, MySQL, Flask

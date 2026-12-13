@@ -1,0 +1,5 @@
+Rahul Menon | rahul.menon@example.com | +1 555 4257
+Summary: Machine learning engineer working on computer vision and NLP. 4 years of experience.
+Experience: ML Engineer, Fabrikam Bank (2023-2025). Worked on OpenCV, PyTorch, MLflow.
+Experience: Analyst, Margie's Travel (2021-2023). Early work with Python, Spark.
+Skills: OpenCV, PyTorch, MLflow, Python, Spark

@@ -1,0 +1,5 @@
+Pooja Silva | pooja.silva@example.com | +1 555 7505
+Summary: Full-stack developer shipping web products end to end. 5 years of experience.
+Experience: Full-stack Developer, Woodgrove AI (2022-2025). Worked on React, JavaScript, Docker.
+Experience: Analyst, Relecloud (2020-2022). Early work with MongoDB, Kubernetes.
+Skills: React, JavaScript, Docker, MongoDB, Kubernetes

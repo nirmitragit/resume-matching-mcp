@@ -1,0 +1,5 @@
+Sanjay Rao | sanjay.rao@example.com | +1 555 8612
+Summary: Java developer working on banking and enterprise systems. 7 years of experience.
+Experience: Java Developer, Acme Analytics (2021-2025). Worked on Oracle, Spring Boot, Docker.
+Experience: Intern, Northwind Logistics (2018-2021). Early work with Git, React.
+Skills: Oracle, Spring Boot, Docker, Java, Jenkins, SQL, Git, React

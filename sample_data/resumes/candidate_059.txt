@@ -1,0 +1,5 @@
+Tariq Carter | tariq.carter@example.com | +1 555 6446
+Summary: Platform engineer running cloud infrastructure. 6 years of experience.
+Experience: Platform Engineer, Northwind Logistics (2022-2024). Worked on Git, AWS, Python.
+Experience: Junior Developer, Contoso Retail (2019-2022). Early work with Terraform, CI/CD.
+Skills: Git, AWS, Python, Go, Terraform, CI/CD

@@ -1,0 +1,6 @@
+Kavya Silva | kavya.silva@example.com | +1 555 8916
+Summary: Java developer working on banking and enterprise systems.
+Experience: Java Developer, Proseware Labs (2023-2025). Worked on Spring Boot, Oracle, Kafka.
+Experience: Junior Developer, Woodgrove AI (2021-2023). Early work with Jenkins, Docker.
+Education: B.Tech Computer Science (2016-2020).
+Skills: Spring Boot, Oracle, Kafka, Jenkins, Docker

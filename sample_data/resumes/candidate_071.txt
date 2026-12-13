@@ -1,0 +1,5 @@
+Chloe Silva | chloe.silva@example.com | +1 555 7797
+Summary: Backend engineer building APIs and data services. 4 years of experience.
+Experience: Backend Engineer, Contoso Retail (2023-2025). Worked on Django, Git, Flask.
+Experience: Analyst, Coho Vineyard (2021-2023). Early work with Redis, AWS.
+Skills: Django, Git, Flask, FastAPI, Docker, Redis, AWS

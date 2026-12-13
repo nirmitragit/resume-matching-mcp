@@ -1,0 +1,6 @@
+Tariq Shah | tariq.shah@example.com | +1 555 1964
+Summary: Machine learning engineer working on computer vision and NLP.
+Experience: ML Engineer, Woodgrove AI (2020-2025). Worked on AWS, Spark, OpenCV.
+Experience: Intern, Fabrikam Bank (2015-2020). Early work with Docker, SQL.
+Education: B.Tech Computer Science (2016-2020).
+Skills: AWS, Spark, OpenCV, Python, PyTorch, Docker, SQL

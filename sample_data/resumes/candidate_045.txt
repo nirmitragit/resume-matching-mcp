@@ -1,0 +1,5 @@
+Neha Gupta | neha.gupta@example.com | +1 555 7971
+Summary: Platform engineer running cloud infrastructure.
+Experience: Platform Engineer, Blue Yonder Health (2023-2025). Worked on CI/CD, Git, Python.
+Experience: Junior Developer, Contoso Retail (2022-2023). Early work with Terraform, AWS.
+Skills: CI/CD, Git, Python, Go, Docker, Terraform, AWS

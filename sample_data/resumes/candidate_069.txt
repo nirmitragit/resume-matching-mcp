@@ -1,0 +1,6 @@
+Aditya Mehta | aditya.mehta@example.com | +1 555 7086
+Summary: Frontend developer focused on web interfaces. 10 years of experience.
+Experience: Frontend Developer, Blue Yonder Health (2020-2024). Worked on Vue, Figma, TypeScript.
+Experience: Junior Developer, Margie's Travel (2015-2020). Early work with React, JavaScript.
+Education: B.Tech Computer Science (2016-2020).
+Skills: Vue, Figma, TypeScript, GraphQL, HTML, React, JavaScript

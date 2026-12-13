@@ -1,0 +1,5 @@
+John Doe | john.doe@example.com | +1 555 2824
+Summary: Backend engineer with 6 years of Python experience.
+Experience: Senior Engineer, Northwind Logistics (2021-2024). Built Python services with Django and FastAPI on PostgreSQL.
+Experience: Engineer, Contoso Retail (2018-2021). Python data pipelines on AWS (Lambda, S3). Containerised services with Docker.
+Skills: Python, Django, FastAPI, PostgreSQL, AWS, Docker, Git

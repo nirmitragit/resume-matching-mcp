@@ -1,0 +1,5 @@
+Ethan Nair | ethan.nair@example.com | +1 555 7209
+Summary: Full-stack developer shipping web products end to end. 9 years of experience.
+Experience: Full-stack Developer, Proseware Labs (2020-2024). Worked on JavaScript, REST, Git.
+Experience: Intern, Relecloud (2016-2020). Early work with TypeScript, Node.js.
+Skills: JavaScript, REST, Git, Docker, AWS, TypeScript, Node.js

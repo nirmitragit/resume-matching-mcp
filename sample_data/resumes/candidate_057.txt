@@ -1,0 +1,5 @@
+Asha Shah | asha.shah@example.com | +1 555 3522
+Summary: Java developer working on banking and enterprise systems.
+Experience: Java Developer, Tailspin Media (2019-2025). Worked on Spring Boot, Java, Docker.
+Experience: Intern, Northwind Logistics (2014-2019). Early work with Kafka, SQL.
+Skills: Spring Boot, Java, Docker, Jenkins, Git, Kafka, SQL

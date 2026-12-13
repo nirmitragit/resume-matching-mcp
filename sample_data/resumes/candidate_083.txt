@@ -1,0 +1,5 @@
+Nisha Malhotra | nisha.malhotra@example.com | +1 555 9394
+Summary: Backend engineer building APIs and data services. 2 years of experience.
+Experience: Backend Engineer, Northwind Logistics (2024-2025). Worked on REST, Python, Django.
+Education: B.Tech Computer Science (2016-2020).
+Skills: REST, Python, Django, PostgreSQL, Flask

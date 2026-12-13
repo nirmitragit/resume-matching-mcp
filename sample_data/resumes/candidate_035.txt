@@ -1,0 +1,5 @@
+Rohan Silva | rohan.silva@example.com | +1 555 9890
+Summary: Frontend developer focused on web interfaces. 4 years of experience.
+Experience: Frontend Developer, Adatum Cloud (2023-2024). Worked on TypeScript, CSS, HTML.
+Experience: Intern, Tailspin Media (2021-2023). Early work with React, AWS.
+Skills: TypeScript, CSS, HTML, JavaScript, GraphQL, Figma, React, AWS

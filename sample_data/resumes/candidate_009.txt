@@ -1,0 +1,5 @@
+Rohan Singh | rohan.singh@example.com | +1 555 1188
+Summary: Backend engineer building APIs and data services.
+Experience: Backend Engineer, Margie's Travel (2019-2024). Worked on Django, FastAPI, REST.
+Experience: Analyst, Proseware Labs (2013-2019). Early work with REST, Redis.
+Skills: Django, FastAPI, REST, Redis

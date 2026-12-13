@@ -1,0 +1,5 @@
+Ishita Okafor | ishita.okafor@example.com | +1 555 9728
+Summary: Machine learning engineer working on computer vision and NLP. 3 years of experience.
+Experience: ML Engineer, Fabrikam Bank (2023-2024). Worked on OpenCV, Python, MLflow.
+Experience: Analyst, Relecloud (2022-2023). Early work with MLflow, TensorFlow.
+Skills: OpenCV, Python, MLflow, TensorFlow

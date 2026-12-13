@@ -1,0 +1,6 @@
+Liam Brooks | liam.brooks@example.com | +1 555 3153
+Summary: Frontend developer focused on web interfaces.
+Experience: Frontend Developer, Blue Yonder Health (2020-2025). Worked on HTML, Git, CSS.
+Experience: Junior Developer, Acme Analytics (2016-2020). Early work with GraphQL, TypeScript.
+Education: B.Tech Computer Science (2016-2020).
+Skills: HTML, Git, CSS, Figma, GraphQL, TypeScript

@@ -1,0 +1,5 @@
+Zara Patel | zara.patel@example.com | +1 555 5352
+Summary: Frontend developer focused on web interfaces. 4 years of experience.
+Experience: Frontend Developer, Tailspin Media (2023-2025). Worked on Angular, TypeScript, HTML.
+Experience: Intern, Blue Yonder Health (2021-2023). Early work with Figma, CSS.
+Skills: Angular, TypeScript, HTML, JavaScript, Figma, CSS

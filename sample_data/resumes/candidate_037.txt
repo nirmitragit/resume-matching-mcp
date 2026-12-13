@@ -1,0 +1,5 @@
+Ishita Shah | ishita.shah@example.com | +1 555 2375
+Summary: Full-stack developer shipping web products end to end.
+Experience: Full-stack Developer, Acme Analytics (2022-2024). Worked on React, REST, TypeScript.
+Experience: Analyst, Margie's Travel (2019-2022). Early work with Node.js, AWS.
+Skills: React, REST, TypeScript, Docker, MongoDB, Node.js, AWS

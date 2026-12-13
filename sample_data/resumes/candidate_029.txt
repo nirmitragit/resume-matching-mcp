@@ -1,0 +1,5 @@
+Priya Carter | priya.carter@example.com | +1 555 5920
+Summary: Data scientist focused on forecasting and experimentation.
+Experience: Data Scientist, Humongous Insurance (2023-2025). Worked on Python, Spark, SQL.
+Experience: Junior Developer, Blue Yonder Health (2022-2023). Early work with scikit-learn, Tableau.
+Skills: Python, Spark, SQL, AWS, scikit-learn, Tableau

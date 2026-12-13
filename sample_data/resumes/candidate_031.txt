@@ -1,0 +1,5 @@
+Sanjay Bose | sanjay.bose@example.com | +1 555 5649
+Summary: Full-stack developer shipping web products end to end.
+Experience: Full-stack Developer, Relecloud (2023-2024). Worked on REST, Docker, MongoDB.
+Experience: Analyst, Adatum Cloud (2021-2023). Early work with Git, JavaScript.
+Skills: REST, Docker, MongoDB, Git, JavaScript

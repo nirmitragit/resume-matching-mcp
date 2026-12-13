@@ -1,0 +1,4 @@
+Diego Malhotra | diego.malhotra@example.com | +1 555 3962
+Summary: Frontend developer focused on web interfaces. 2 years of experience.
+Experience: Frontend Developer, Adatum Cloud (2024-2025). Worked on CSS, TypeScript, React.
+Skills: CSS, TypeScript, React, Figma

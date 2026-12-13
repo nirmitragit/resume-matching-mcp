@@ -1,0 +1,4 @@
+Chloe Okafor | chloe.okafor@example.com | +1 555 4111
+Summary: Java developer working on banking and enterprise systems. 0 years of experience.
+Experience: Java Developer, Contoso Retail (2025-2025). Worked on SQL, Java, Oracle.
+Skills: SQL, Java, Oracle, Kafka, Docker, React

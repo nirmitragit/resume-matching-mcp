@@ -1,0 +1,5 @@
+Chloe Novak | chloe.novak@example.com | +1 555 6400
+Summary: Machine learning engineer working on computer vision and NLP.
+Experience: ML Engineer, Lucerne Studio (2021-2024). Worked on PyTorch, Docker, Python.
+Experience: Analyst, Acme Analytics (2018-2021). Early work with Python, MLflow.
+Skills: PyTorch, Docker, Python, MLflow

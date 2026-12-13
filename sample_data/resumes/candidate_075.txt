@@ -1,0 +1,5 @@
+Sanjay Das | sanjay.das@example.com | +1 555 2786
+Summary: Full-stack developer shipping web products end to end. 12 years of experience.
+Experience: Full-stack Developer, Coho Vineyard (2019-2025). Worked on Docker, React, Node.js.
+Experience: Junior Developer, Relecloud (2013-2019). Early work with JavaScript, Kubernetes.
+Skills: Docker, React, Node.js, TypeScript, JavaScript, Kubernetes

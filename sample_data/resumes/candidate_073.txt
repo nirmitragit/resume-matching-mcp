@@ -1,0 +1,6 @@
+Ishita Menon | ishita.menon@example.com | +1 555 4362
+Summary: Full-stack developer shipping web products end to end.
+Experience: Full-stack Developer, Acme Analytics (2023-2024). Worked on JavaScript, Node.js, Docker.
+Experience: Intern, Adatum Cloud (2022-2023). Early work with Docker, Git.
+Education: B.Tech Computer Science (2016-2020).
+Skills: JavaScript, Node.js, Docker, Git

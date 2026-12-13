@@ -1,0 +1,5 @@
+Rohan Lindqvist | rohan.lindqvist@example.com | +1 555 6153
+Summary: Machine learning engineer working on computer vision and NLP. 1 years of experience.
+Experience: ML Engineer, Relecloud (2025-2025). Worked on MLflow, OpenCV, AWS.
+Education: B.Tech Computer Science (2016-2020).
+Skills: MLflow, OpenCV, AWS, Docker, TensorFlow

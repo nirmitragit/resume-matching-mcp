@@ -1,0 +1,4 @@
+Neha Carter | neha.carter@example.com | +1 555 1339
+Summary: Java developer working on banking and enterprise systems.
+Experience: Java Developer, Wingtip Toys (2025-2024). Worked on SQL, Docker, Kafka.
+Skills: SQL, Docker, Kafka, Jenkins, Python

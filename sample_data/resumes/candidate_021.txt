@@ -1,0 +1,5 @@
+Pooja Silva | pooja.silva@example.com | +1 555 5905
+Summary: Frontend developer focused on web interfaces. 5 years of experience.
+Experience: Frontend Developer, Proseware Labs (2022-2025). Worked on HTML, Figma, CSS.
+Experience: Analyst, Contoso Retail (2020-2022). Early work with CSS, TypeScript.
+Skills: HTML, Figma, CSS, TypeScript

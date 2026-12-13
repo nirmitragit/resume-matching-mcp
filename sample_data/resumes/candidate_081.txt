@@ -1,0 +1,6 @@
+Divya Kapoor | divya.kapoor@example.com | +1 555 2140
+Summary: Platform engineer running cloud infrastructure.
+Experience: Platform Engineer, Lucerne Studio (2022-2025). Worked on AWS, Go, Kubernetes.
+Experience: Intern, Margie's Travel (2019-2022). Early work with Kubernetes, Terraform.
+Education: B.Tech Computer Science (2016-2020).
+Skills: AWS, Go, Kubernetes, Terraform

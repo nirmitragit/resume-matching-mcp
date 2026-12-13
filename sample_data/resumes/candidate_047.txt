@@ -1,0 +1,5 @@
+Owen Shah | owen.shah@example.com | +1 555 3068
+Summary: Data scientist focused on forecasting and experimentation. 12 years of experience.
+Experience: Data Scientist, Adatum Cloud (2019-2025). Worked on Python, pandas, scikit-learn.
+Experience: Intern, Contoso Retail (2013-2019). Early work with SQL, AWS.
+Skills: Python, pandas, scikit-learn, Spark, SQL, AWS

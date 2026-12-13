@@ -1,0 +1,5 @@
+Neha Carter | neha.carter@example.com | +1 555 6168
+Summary: Frontend developer focused on web interfaces.
+Experience: Frontend Developer, Lucerne Studio (2021-2024). Worked on JavaScript, Angular, GraphQL.
+Experience: Intern, Woodgrove AI (2017-2021). Early work with Git, Figma.
+Skills: JavaScript, Angular, GraphQL, Git, Figma
